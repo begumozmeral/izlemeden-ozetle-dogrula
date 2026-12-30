@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+usage.json
+.DS_Store
+CLAUDE.md
+Teknik_Ozet_eski.pdf
+Teknik_Ozet_kaynak.html
